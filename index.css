@@ -1,0 +1,50 @@
+
+.The-Body{
+
+
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+}
+
+
+
+
+.bg-dark-custom {
+            background-color: #0b0d0f !important;
+        }
+
+.text-light{
+    color:white
+}
+
+.img-container {
+    background-color: #0b0d0f;
+    padding: 40px 20px;
+    margin: 40px auto;
+    max-width: 2000px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    width: 100%;
+}
+
+.row-bar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 130px; 
+    flex-wrap: wrap;
+}
+
+.row-bar img {
+    width: 80px;     
+    height: 80px;     
+    object-fit: contain; 
+    object-position: center;
+    filter: grayscale(0%); 
+    transition: transform 0.3s ease;
+}
+
+.row-bar img:hover {
+    transform: scale(1.1); 
+}
